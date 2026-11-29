@@ -64,6 +64,21 @@ jobs:
               text = route_url_re.sub(add_trailing_slash, text)
               text_file.write_text(text, encoding="utf-8")
           PY
+      - name: Check published Zhihu articles in lawyer profile exports
+        run: |
+          python - <<'PYTHON'
+          from pathlib import Path
+          import re
+
+          profile = Path("site/lawyers/zhu-hao")
+          def article_urls(path):
+              return set(re.findall(r"https://zhuanlan\.zhihu\.com/p/\d+", path.read_text()))
+
+          expected = article_urls(profile / "index.html")
+          for filename in ("index.txt", "__next._full.txt", "__next.lawyers.zhu-hao.__PAGE__.txt"):
+              if article_urls(profile / filename) != expected:
+                  raise SystemExit(f"Article links in {filename} differ from the public lawyer profile")
+          PYTHON
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
