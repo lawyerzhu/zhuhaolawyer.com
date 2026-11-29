@@ -52,6 +52,9 @@ jobs:
           for text_file in Path("site").rglob("*"):
               if not text_file.is_file() or text_file.suffix.lower() not in {".html", ".json", ".txt", ".xml"}:
                   continue
+              # Next.js route payloads serialize JSON and must remain byte-for-byte intact.
+              if text_file.name == "index.txt" or (text_file.name.startswith("__next.") and text_file.suffix == ".txt"):
+                  continue
               try:
                   text = text_file.read_text(encoding="utf-8")
               except UnicodeDecodeError:
