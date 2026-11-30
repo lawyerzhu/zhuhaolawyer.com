@@ -1,10 +1,10 @@
 {
   "builtAt": "2026-11-30",
-  "sourceCommit": "abd80f50a3d505609b29aad466b4115333897b23",
+  "sourceCommit": "f920c00c221346f65f028f4f73dc33e0da9f2af1",
   "archive": "zhuhaolawyer-site.zip",
-  "sha256": "40f8de9823faab3f5f9cab25492ca645145a28e1e177ff49cffe37d4f4ce925d",
+  "sha256": "0296dc1602500ef206690524f4a14d5bc94ae1532ec95bca8363f5f0969a84e4",
   "publicPages": 45,
-  "blankDownloads": 11,
+  "blankDownloads": 12,
   "searchVerification": [
     "Bing Webmaster Tools",
     "Toutiao Search"
