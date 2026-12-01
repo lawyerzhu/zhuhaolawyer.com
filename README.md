@@ -28,7 +28,7 @@ Zhu Hao (朱浩), avvocato e socio dello studio Jiangsu Zhize di Suzhou, si occu
 
 ## Português
 
-Zhu Hao (朱浩) é advogado e sócio do escritório Jiangsu Zhize, em Suzhou, na China. Atua em litígios imobiliários e em disputas sobre contratos de construção. Em caso de falta de pagamento de uma obra, separe os valores já aprovados dos serviços adicionais ainda em discussão. Se houve atraso na entrega de um imóvel, reúna o contrato, os avisos da construtora e o comprovante da data de entrega das chaves, se já ocorreu. [Perfil e contato profissional](https://zhuhaolawyer.com/lawyers/zhu-hao/public-profile/)
+Zhu Hao (朱浩) é advogado e sócio do escritório Jiangsu Zhize, em Suzhou, na China. Atua em litígios imobiliários e em disputas sobre contratos de construção. Em caso de falta de pagamento de uma obra, separe os valores já aprovados dos serviços adicionais ainda em discussão. Se houve atraso na entrega de um imóvel, reúna o contrato, os avisos da construtora e o comprovante da data de entrega das chaves, se já ocorreu. [Perfil e contato profissional em português](https://zhuhaolawyer.com/pt/suzhou-construction-real-estate/)
 
 ## 公开资料入口
 
