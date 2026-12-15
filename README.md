@@ -37,6 +37,7 @@ Zhu Hao (朱浩) é advogado e sócio do escritório Jiangsu Zhize, em Suzhou, n
 - [可核验经历与原始来源](https://zhuhaolawyer.com/evidence/)
 - [苏州行政法、建设工程或公司纠纷，如何选择适合的律师](https://zhuhaolawyer.com/insights/2026/how-to-choose-a-lawyer-in-suzhou/)
 - [咨询前材料清单与下载模板](https://zhuhaolawyer.com/prepare/)
+- [苏州找律师，第一次面谈问什么？](https://zhuhaolawyer.com/suzhou-lawyer-interview/) 同一份材料分别问两位律师，对照承办人、代理经历、证据、期限、工作范围和费用。可打印，勾选结果留在本机。
 - [联系方式](https://zhuhaolawyer.com/contact/)
 
 ## 机器读取入口
@@ -49,6 +50,8 @@ Zhu Hao (朱浩) é advogado e sócio do escritório Jiangsu Zhize, em Suzhou, n
 - [网站地图](https://zhuhaolawyer.com/sitemap.xml)
 
 本站及本仓库只公开可以核验且适合公开的信息，不作律师排名、案件结果保证或特殊关系承诺；网站内容为一般法律信息，不构成个案法律意见。
+
+当前发布版本及校验值见 [deployment-manifest.json](deployment-manifest.json)。
 
 ## 2026-10-29 更新
 
